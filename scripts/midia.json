@@ -1,0 +1,13 @@
+{
+  "_comentario": "Ajustes opcionais por destino: { \"slug\": { \"fonte\": \"brutos/F04_foto.jpg\" } } ou { \"slug\": { \"fonte\": \"brutos/B03_bruta.mp4\", \"tempo\": 2.5 } }. Caminhos relativos à pasta da matéria em 02_CONTEUDOS.",
+  "rua-iluminada-familia-moletta": {
+    "fonte": "brutos/F02_foto.jpg"
+  },
+  "show-de-aguas-parque-tingui": {
+    "fonte": "brutos/B13.mov",
+    "tempo": 9.71
+  },
+  "confeitaria-kliewer": {
+    "fonte": "brutos/F08_foto.jpg"
+  }
+}

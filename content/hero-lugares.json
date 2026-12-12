@@ -1,0 +1,30 @@
+{
+  "trecho": 2.6,
+  "fade": 0.6,
+  "lugares": [
+    {
+      "nome": "Cristo Redentor",
+      "local": "Rio de Janeiro, Brasil"
+    },
+    {
+      "nome": "Oia",
+      "local": "Santorini, Grécia"
+    },
+    {
+      "nome": "Coliseu",
+      "local": "Roma, Itália"
+    },
+    {
+      "nome": "Torre Eiffel",
+      "local": "Paris, França"
+    },
+    {
+      "nome": "Balões da Capadócia",
+      "local": "Turquia"
+    },
+    {
+      "nome": "Jardim Botânico",
+      "local": "Curitiba, Brasil"
+    }
+  ]
+}
