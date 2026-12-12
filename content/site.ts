@@ -14,7 +14,7 @@ export const site = {
    * WhatsApp com DDI + DDD + número, só dígitos. Ex.: "5541999999999".
    * Enquanto estiver vazio, os botões abrem o WhatsApp para a pessoa escolher o contato.
    */
-  whatsapp: "",
+  whatsapp: "554185190327",
 
   /** E-mail de contato. Vazio = não aparece no site. */
   email: "",
