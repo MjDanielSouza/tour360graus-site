@@ -38,8 +38,8 @@ for (let i = 1; i < CLIPES.length; i++) {
 const filtro = prep + cadeia;
 const base = ["-hide_banner", "-loglevel", "error", "-y", ...entradas, "-filter_complex", filtro, "-map", "[saida]", "-an"];
 
-execFileSync("ffmpeg", [...base, "-c:v", "libx264", "-preset", "slow", "-crf", "26", "-movflags", "+faststart", "public/videos/hero.mp4"], { stdio: "inherit" });
-execFileSync("ffmpeg", [...base, "-c:v", "libvpx-vp9", "-b:v", "0", "-crf", "38", "-row-mt", "1", "public/videos/hero.webm"], { stdio: "inherit" });
+execFileSync("ffmpeg", [...base, "-c:v", "libx264", "-profile:v", "high", "-level", "4.0", "-pix_fmt", "yuv420p", "-preset", "slow", "-crf", "26", "-movflags", "+faststart", "public/videos/hero.mp4"], { stdio: "inherit" });
+execFileSync("ffmpeg", [...base, "-c:v", "libvpx-vp9", "-pix_fmt", "yuv420p", "-b:v", "0", "-crf", "38", "-row-mt", "1", "public/videos/hero.webm"], { stdio: "inherit" });
 execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-ss", "0.5", "-i", "public/videos/hero.mp4", "-frames:v", "1", "-q:v", "4", "public/videos/hero.jpg"], { stdio: "inherit" });
 writeFileSync(
   "content/hero-lugares.json",

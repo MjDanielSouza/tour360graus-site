@@ -25,6 +25,10 @@ export function VideoLocal({
   useEffect(() => {
     const el = ref.current;
     if (!el || reduzido) return;
+    // iOS/Safari só toca sozinho se o vídeo estiver mudo de verdade (o React não grava o atributo "muted" no HTML)
+    el.muted = true;
+    el.defaultMuted = true;
+    el.setAttribute("muted", "");
     const obs = new IntersectionObserver(
       ([e]) => {
         if (e.isIntersecting) el.play().catch(() => {});
@@ -44,14 +48,16 @@ export function VideoLocal({
       muted
       loop
       playsInline
-      preload="none"
+      autoPlay={preencher && !reduzido}
+      preload={preencher ? "auto" : "none"}
       poster={video.poster}
       controls={reduzido && !preencher}
       aria-label={video.alt}
       className={`${preencher ? "absolute inset-0 h-full w-full" : `w-full ${proporcao}`} object-cover ${className}`}
     >
-      {video.webm && <source src={video.webm} type="video/webm" />}
+      {/* MP4 (H.264) primeiro: é o que o iPhone/Safari toca com certeza */}
       {video.mp4 && <source src={video.mp4} type="video/mp4" />}
+      {video.webm && <source src={video.webm} type="video/webm" />}
     </video>
   );
 }

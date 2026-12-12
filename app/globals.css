@@ -57,6 +57,14 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
   -webkit-text-size-adjust: 100%;
+  /* iPhone/Safari: nada pode empurrar a página para o lado (a tela fica sempre centrada) */
+  overflow-x: hidden;
+}
+@supports (overflow: clip) {
+  html,
+  body {
+    overflow-x: clip;
+  }
 }
 
 body {
@@ -99,6 +107,9 @@ body {
 
 /* Barra de rolagem horizontal discreta nos carrosséis */
 .rolagem-x {
+  /* deslizar um trilho de cartões não arrasta a página nem volta a página no iPhone */
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
   scrollbar-color: rgb(255 255 255 / 0.25) transparent;
 }
