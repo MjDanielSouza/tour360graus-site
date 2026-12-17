@@ -7,7 +7,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 
 const CONTEUDOS = path.resolve("../../02_CONTEUDOS");
-const DRIVE = process.env.DRIVE_MILENA || "G:/Meu Drive/MILENA_360";
+const DRIVE = process.env.DRIVE_MILENA || "G:/Meu Drive/02_PRODUTORA/CLIENTES/MILENA_360";
 const refazer = process.argv.includes("--refazer");
 
 // slug da matéria → pasta local do carrossel
